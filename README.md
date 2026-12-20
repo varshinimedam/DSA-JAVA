@@ -1,2 +1,2 @@
 # DSA-JAVA
-Java solutionss for data structures and algorithms and leetcode problems
+Java solutions for data structures and algorithms and leetcode problems
